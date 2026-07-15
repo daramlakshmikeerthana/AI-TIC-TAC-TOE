@@ -35,3 +35,5 @@ py main.py
 - The AI is `O`
 - Enter a number from `1` to `9` for your move
 - The AI will respond automatically
+## Author
+Daram Lakshmi Keerthana
