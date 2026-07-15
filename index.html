@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tic-Tac-Toe Mini App</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">🧠</span>
+        <div>
+          <h1>AI Tic-Tac-Toe</h1>
+          <p>Smart Mini App</p>
+        </div>
+      </div>
+      <div class="status-pill" id="statusPill">🎮 Your turn</div>
+    </header>
+
+    <main class="game-layout">
+      <section class="hero-card">
+        <div class="hero-text">
+          <span class="badge">⚡ Intelligent Opponent</span>
+          <h2>Play against a smart AI from your browser.</h2>
+          <p>Choose your move, beat the machine, and enjoy a polished mini-app experience.</p>
+        </div>
+        <div class="scoreboard">
+          <div class="stat-card">
+            <span>🏆 Wins</span>
+            <strong id="playerWins">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>🤖 AI Wins</span>
+            <strong id="aiWins">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>📌 Draws</span>
+            <strong id="draws">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="game-card">
+        <div class="board-wrapper">
+          <div class="board" id="board" aria-label="Tic Tac Toe board"></div>
+        </div>
+
+        <div class="controls">
+          <button id="restartBtn" class="primary-btn">🔄 Restart Match</button>
+          <button id="newRoundBtn" class="ghost-btn">🎯 New Round</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
